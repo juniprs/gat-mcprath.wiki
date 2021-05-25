@@ -22,9 +22,11 @@
 | `title` | string | not null |
 | `description` | string | not null |
 | `user_id` | integer | not null |
+| `product_id` | integer | not null |
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * belongs_to :user
+  * belongs_to :product
 
 ### `cart`
 
