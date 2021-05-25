@@ -10,7 +10,6 @@
 | updated_at | datetime | not null|
   * index on email, unique: true
   * index on session_token
-Associations:
   * has_one :cart
   * has_one :wishlist
   * has_many :reviews
@@ -25,7 +24,6 @@ Associations:
 | user_id | integer | not null |
 | created_at | datetime | not null| 
 | updated_at | datetime | not null|
-Associations:
   * belongs_to :user
 
 ### `cart`
@@ -37,7 +35,6 @@ Associations:
 | created_at | datetime | not null| 
 | updated_at | datetime | not null|
   * index on user_id, unique: true
-Associations:
   * belongs_to :user
   * has_many :cart_items
 
@@ -50,7 +47,6 @@ Associations:
 | created_at | datetime | not null| 
 | updated_at | datetime | not null|
   * index on user_id, unique: true
-Associations:
   * belongs_to user
   * has_many :wishlist_items
 
@@ -66,7 +62,6 @@ Associations:
 | category_id | integer | not null |
 | created_at | datetime | not null| 
 | updated_at | datetime | not null|
-Associations:
   * belongs_to :category
   * has_many :cart_items
   * has_many :wishlist_items
@@ -81,5 +76,4 @@ Associations:
 | category_id | integer | not null |
 | created_at | datetime | not null| 
 | updated_at | datetime | not null|
-Associations:
   * has_many :products
