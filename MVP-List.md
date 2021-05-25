@@ -1,18 +1,18 @@
 Gat McPrath, a Pat McGrath clone, is a cosmetics brand shopping website that allows users to save and purchase the brand's cosmetics. Users are also able to leave reviews of the products after purchasing.
 
-1. Hosting on Heroku
+### 1. Hosting on Heroku
 
-2. New account creation, login, and guest/demo login
-*  Users can sign up, sign in, log out
-*  Users can use a demo login to try the site
-*  Users can't user certain features without logging in (adding to wishlist & writing reviews)
+### 2. New account creation, login, and guest/demo login
+``*  Users can sign up, sign in, log out``
+``*  Users can use a demo login to try the site``
+``*  Users can't user certain features without logging in (adding to wishlist & writing reviews)``
 
-2. Product Listings/(Bonus: Categories)
-*  Users can view all products
-*  Users can view a specific product individually
-*  Each individual product will have a description, price, photos, and optional reviews
-*  Products will be filtered into different categories
-*  Users can click on different category tabs to browse corresponding products
+### 2. Product Listings/(Bonus: Categories)
+``*  Users can view all products``
+``*  Users can view a specific product individually``
+``*  Each individual product will have a description, price, photos, and optional reviews``
+``*  Products will be filtered into different categories``
+``*  Users can click on different category tabs to browse corresponding products
 
 3. Shopping cart/(Bonus: Wishlist)
 *  Logged in users can add, edit, and remove items in their shopping cart/wishlist
