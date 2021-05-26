@@ -46,6 +46,7 @@
 | ------------- |:-------------:|--------------:|
 | `id`            | integer       | not null, primary key     |
 | `user_id` | integer | not null, indexed, unique|
+| `product_id` | integer | not null, indexed, unique|
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * index on user_id, unique: true
@@ -58,15 +59,14 @@
 | ------------- |:-------------:|--------------:|
 | `id`            | integer       | not null, primary key         |
 | `name`    | string        | not null        |
-| `description`     | string        | not null        |
-| `details` | text | not null |
+| `description`     | text        | not null        |
 | `price`     | integer        | not null        |
 | `category_id` | integer | not null |
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * belongs_to :category
-  * has_many :cart_items
-  * has_many :wishlist_items
+  * belongs_to :cart
+  * belongs_to :wishlist
   * has_many :reviews
 
 ### `categories`
@@ -75,7 +75,6 @@
 | ------------- |:-------------:|--------------:|
 | `id`            | integer       | not null, primary key         |
 | `name`    | string        | not null        |
-| `category_id` | integer | not null |
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * has_many :products
