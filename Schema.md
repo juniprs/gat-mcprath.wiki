@@ -21,37 +21,60 @@
 | `id`            | integer       | not null, primary key     |
 | `title` | string | not null |
 | `description` | string | not null |
-| `user_id` | integer | not null |
-| `product_id` | integer | not null |
+| `user_id` | integer | not null, foreign key (users)|
+| `product_id` | integer | not null, foreign key (products) |
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * belongs_to :user
   * belongs_to :product
 
-### `cart`
+### `carts`
 
 | **column name**   | **data type**     |**details**        |
 | ------------- |:-------------:|--------------:|
 | `id`            | integer       | not null, primary key     |
-| `user_id` | integer | not null, indexed, unique|
+| `user_id` | integer | not null, indexed, unique, foreign key (users)|
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * index on user_id, unique: true
   * belongs_to :user
   * has_many :cart_items
 
-### `wishlist`
+### `cart_items`
 
 | **column name**   | **data type**     |**details**        |
 | ------------- |:-------------:|--------------:|
 | `id`            | integer       | not null, primary key     |
-| `user_id` | integer | not null, indexed, unique|
-| `product_id` | integer | not null, indexed, unique|
+| `cart_id` | integer | not null, indexed, foreign key (carts)|
+| `product_id` | integer | not null, indexed, foreign key (products)|
+| `created_at` | datetime | not null| 
+| `updated_at` | datetime | not null|
+  * index on cart_id
+  * belongs_to :cart
+
+### `wishlists`
+
+| **column name**   | **data type**     |**details**        |
+| ------------- |:-------------:|--------------:|
+| `id`            | integer       | not null, primary key     |
+| `user_id` | integer | not null, indexed, unique, foreign key (users)|
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * index on user_id, unique: true
   * belongs_to user
   * has_many :wishlist_items
+
+### `wishlist_items`
+
+| **column name**   | **data type**     |**details**        |
+| ------------- |:-------------:|--------------:|
+| `id`            | integer       | not null, primary key     |
+| `wishlist_id` | integer | not null, indexed, foreign key (wishlists)|
+| `product_id` | integer | not null, indexed, foreign key (products)|
+| `created_at` | datetime | not null| 
+| `updated_at` | datetime | not null|
+  * index on wishlist_id
+  * belongs_to :wishlist
 
 ### `products`
 
@@ -61,7 +84,7 @@
 | `name`    | string        | not null        |
 | `description`     | text        | not null        |
 | `price`     | integer        | not null        |
-| `category_id` | integer | not null |
+| `category_id` | integer | not null, foreign key (category) |
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * belongs_to :category
