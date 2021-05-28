@@ -2,22 +2,22 @@
  * `GET /StaticPagesController#root`
 
 # API Endpoints
-##  ```users```
+###  ```users```
  * ```GET /api/users/:id``` - return the user's own information if the user is logged in (user's show page)
  * ```POST /api/users``` - sign up user
-##  ```session```
+###  ```session```
  * ```POST /api/session``` - log in user
  * ```DELETE /api/session``` - log out user
-##  ```products```
+###  ```products```
  * ```GET /api/products``` - return all product listings
  * ```GET /api/products/:id``` - return selected product
-##. ```cart```
+###  ```cart```
  * (only available when the specific user is logged in)
  * ```GET /api/cart``` - return the user's cart
  * ```POST /api/cart``` - add product to cart
  * ```PATCH /api/cart/:product_id``` - update the quantity of a specific product in the cart
  * ```DELETE /api/cart/:product_id``` - remove a specific product from the cart
-##  ```reviews```
+###  ```reviews```
  * ```GET /api/users/:user_id/reviews``` - return reviews the user has made (must be logged in)
  * ```GET /api/products/:product_id/reviews``` - return reviews of a specific product
  * ```POST /api/products/:product_id/reviews``` - add review to a specific product (must be logged in)
