@@ -72,14 +72,14 @@
             1: {
                 id: 1,
                 title: 'i\'m addicted',
-                description: 'seriously made my eyes pop, but now i can\'t see. looks super flattering, though (i think). repurchasing!',
+                description: 'seriously made my eyes pop and looks super flattering. repurchasing!',
                 user_id: 1,
                 product_id: 2
             },
             2: {
                 id: 2,
                 title: 'LOVE',
-                description: 'love all of her makeup, but this is my holy grail product! i repurchase everytime it\'s in stock!'
+                description: 'love all of her makeup products, but this is my holy grail product! i repurchase every time it\'s in stock!'
                 user_id: 2,
                 product_id: 1
             }
