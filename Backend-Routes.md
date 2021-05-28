@@ -2,7 +2,7 @@
  * ```GET /StaticPagesController#root```
 
 # API Endpoints
-##```users```
+```## users```
  * ```GET /api/users/:id``` - return the user's own information if the user is logged in (user's show page)
  * ```POST /api/users``` - sign up user
 ```## session```
