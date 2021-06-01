@@ -30,23 +30,11 @@
                 img_url: 'https://cdn.shopify.com/s/files/1/1463/9662/products/PMG_BLITZTRANCE-EXT_CARTON_LOVETRAIN.jpg?v=1556731327'
             }
         },
-
-        categories: {
-            1: {
-                id: 1,
-                name: 'EYES'
-            },
-            2: {
-                id: 2,
-                name: 'LIPS'
-            }
-        },
-
         carts: {
             1: {
                 id: 1,
                 user_id: 1,
-                cart_item_id: [1]
+                cart_items_id: [1]
             },
             2: {
                 id: 2,
@@ -54,20 +42,6 @@
                 cart_item_id: [2, 2, 2, 2]
             }
         },
-
-        wishlists: {
-            1: {
-                id: 1,
-                user_id: 1
-                wishlist_item_id: []
-            },
-            2: {
-                id: 2,
-                user_id: 2,
-                wishlist_item_id: [2, 2, 2, 2, 2, 2, 2, 2, 2]
-            }
-        },
-
         reviews: {
             1: {
                 id: 1,
