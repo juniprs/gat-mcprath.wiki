@@ -13,10 +13,10 @@
  * ```GET /api/products/:id``` - return selected product
 ###  ```cart```
  * (only available when the specific user is logged in)
- * ```GET /api/cart``` - return the user's cart
- * ```POST /api/cart``` - add product to cart
- * ```PATCH /api/cart/:product_id``` - update the quantity of a specific product in the cart
- * ```DELETE /api/cart/:product_id``` - remove a specific product from the cart
+ * ```GET /api/cart/:id``` - return the user's cart
+ * ```POST /api/cart/:id``` - add product to cart
+ * ```PATCH /api/cart/:id/``` - update the quantity of a specific product in the cart
+ * ```DELETE /api/cart/:id/``` - remove a specific product from the cart
 ###  ```reviews```
  * ```GET /api/users/:user_id/reviews``` - return reviews the user has made (must be logged in)
  * ```GET /api/products/:product_id/reviews``` - return reviews of a specific product
