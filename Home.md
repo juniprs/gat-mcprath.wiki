@@ -1,6 +1,7 @@
 Welcome to the Gat-McPrath-FSP wiki!
 
 # Gat McPrath Design Documents
+[Gat McPrath Live!](https://gat-mcprath.herokuapp.com/#/)
 
   * [MVP List](https://github.com/juniprs/Gat-McPrath-FSP/wiki/MVP-List)
   * [Schema](https://github.com/juniprs/Gat-McPrath-FSP/wiki/Schema)
