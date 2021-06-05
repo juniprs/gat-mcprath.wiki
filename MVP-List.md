@@ -2,7 +2,7 @@ Gat McPrath, a Pat McGrath clone, is a cosmetics brand shopping website that all
 
 ### 1. Hosting on Heroku(06/01/2021, 0.5 days)
 
-### 2. New account creation, login, and guest/demo login (2 days)
+### 2. New account creation, login, and guest/demo login (06/04/2021, 2 days)
   *  Users can sign up, sign in, log out
   *  Users can use a demo login to try the site
   *  Users can have certain features persist if logged in, even after logging out (cart & reviews)
