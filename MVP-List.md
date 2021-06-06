@@ -5,7 +5,7 @@ Gat McPrath, a Pat McGrath clone, is a cosmetics brand shopping website that all
 ### 2. New account creation, login, and guest/demo login (06/04/2021, 2 days)
   *  Users can sign up, sign in, log out
   *  Users can use a demo login to try the site
-  *  Users can have certain features persist if logged in, even after logging out (cart & reviews)
+  *  Users' own cart persist when logged in, even after logging out
 
 ### 3. Product Listings (2 days)
   *  Users can view all products
