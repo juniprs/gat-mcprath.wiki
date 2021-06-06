@@ -11,21 +11,6 @@
   * index on email, unique: true
   * index on session_token
   * has_one :cart
-  * has_many :reviews
-
-### `reviews`
-
-| **column name**   | **data type**     |**details**        |
-| ------------- |:-------------:|--------------:|
-| `id`            | integer       | not null, primary key     |
-| `title` | string | not null |
-| `description` | string | not null |
-| `user_id` | integer | not null, foreign key (users)|
-| `product_id` | integer | not null, foreign key (products) |
-| `created_at` | datetime | not null| 
-| `updated_at` | datetime | not null|
-  * belongs_to :user
-  * belongs_to :product
 
 ### `carts`
 
@@ -63,4 +48,4 @@
 | `created_at` | datetime | not null| 
 | `updated_at` | datetime | not null|
   * belongs_to :cart
-  * has_many :reviews
+  * has_one_attached :photo
