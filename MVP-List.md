@@ -10,7 +10,7 @@ Gat McPrath, a Pat McGrath clone, is a cosmetics brand shopping website that all
 ### 3. Product Listings (2 days)
   *  Users can view all products
   *  Users can view a specific product individually
-  *  Each individual product will have a description, price, photos, and optional reviews
+  *  Each individual product will have a description, price, and photos
 
 ### 4. Shopping cart (2 days)
   *  Logged in users can add, edit, and remove items in their shopping cart
