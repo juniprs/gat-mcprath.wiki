@@ -2,7 +2,7 @@
    * `Splash`
  * `/login`
    * `SessionForm`
- * `/signup`
+ * `/register`
    * `SessionForm`
  * `/products`
    * `ProductIndex`
