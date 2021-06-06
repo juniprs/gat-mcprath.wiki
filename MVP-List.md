@@ -17,20 +17,18 @@ Gat McPrath, a Pat McGrath clone, is a cosmetics brand shopping website that all
   *  If a logged out use tries to add an item to their shopping cart, they will be redirected to the log in page
   *  Shopping cart will display the number of items and the total price (individual and total)
 
-### 5. Reviews (2 days)
-  *  Users can read reviews left previously
-  *  Logged in users can leave a review for purchased products
-  *  Logged in users can edit and remove their review
-
-### 6. Search (2 days)
+### 5. Search (2 days)
   *  Users can search for a product from the nav bar on every page
   *  Suggestions will show up after the user stops typing (via debouncing)
   *  If no result is found after typing, a corresponding message will be shown before clicking 'search'
 
-### 7. Bonus: Categories & Wishlist
+### 6. Bonus: Categories, Wishlist, Reviews
   *  Products will be filtered into different categories
   *  Users can click on different category tabs to browse corresponding products
   *  Logged in users can add, edit, and remove items in their wishlist
   *  If a logged out use tries to add an item to their wishlist, they will be redirected to the log in page
+  *  Users can read reviews left previously
+  *  Logged in users can leave a review for purchased products
+  *  Logged in users can edit and remove their review
 
 ### 7. Production README (0.5 days)
