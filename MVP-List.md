@@ -1,4 +1,4 @@
-Gat McPrath, a Pat McGrath clone, is a cosmetics brand shopping website that allows users to wishlist and purchase the brand's cosmetics. Users are also able to leave reviews of the products after purchasing.
+Gat McPrath, a Pat McGrath clone, is a cosmetics shopping website that allows users to browse and purchase the brand's cosmetics.
 
 ### 1. Hosting on Heroku(06/01/2021, 0.5 days)
 
