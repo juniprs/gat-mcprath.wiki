@@ -41,23 +41,8 @@
                 user_id: 2,
                 cart_item_id: [2, 2, 2, 2]
             }
-        },
-        reviews: {
-            1: {
-                id: 1,
-                title: 'i\'m addicted',
-                description: 'seriously made my eyes pop and looks super flattering. repurchasing!',
-                user_id: 1,
-                product_id: 2
-            },
-            2: {
-                id: 2,
-                title: 'LOVE',
-                description: 'love all of her makeup products, but this is my holy grail product! i repurchase every time it\'s in stock!'
-                user_id: 2,
-                product_id: 1
-            }
         }
+  
     },
     
     ui: {
