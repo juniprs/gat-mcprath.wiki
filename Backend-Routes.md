@@ -17,9 +17,3 @@
  * ```POST /api/cart/:id``` - add product to cart
  * ```PATCH /api/cart/:id/``` - update the quantity of a specific product in the cart
  * ```DELETE /api/cart/:id/``` - remove a specific product from the cart
-###  ```reviews```
- * ```GET /api/users/:user_id/reviews``` - return reviews the user has made (must be logged in)
- * ```PATCH /api/product/:product_id/reviews/:id``` - update a user's own review (must be logged in)
- * ```GET /api/products/:product_id/reviews``` - return reviews of a specific product
- * ```POST /api/products/:product_id/reviews``` - add review to a specific product (must be logged in)
- * ```DELETE /api/products/:product_id/reviews/:id``` - remove a user's own review (must be logged in)
